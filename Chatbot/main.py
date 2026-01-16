@@ -9,7 +9,7 @@
 import streamlit as st
 from openai import OpenAI
 
-modelo_ia = OpenAI(api_key="a key da api")
+modelo_ia = OpenAI(api_key="OPENAI_API_KEY")
 
 st.write("# Chatbot com IA")
 
